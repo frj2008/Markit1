@@ -1,0 +1,246 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+#head {
+    background-color: #0a2342;
+    height: 100px;
+    box-shadow: 0px 5px 5px 1px black;
+}
+
+h1 {
+    font-family: roboto;
+    letter-spacing: 4px;
+    padding-top: 20px;
+    color: white;
+    padding-bottom: 10px;
+}
+
+#a1 {
+    font-family: roboto;
+    background-color: royalblue;
+    color: white;
+    border: none;
+    height: 25px;
+    width: 60px;
+    margin-right: 5px;
+    border-radius: 15px;
+    font-size: 14px;
+    box-shadow: 3px 3px 3px 1px black;
+}
+
+#a2 {
+    font-family: roboto;
+    margin-left: 5px;
+    height: 25px;
+    width: 60px;
+    border: none;
+    border-radius: 15px;
+    font-size: 14px;
+    box-shadow: 3px 3px 3px 1px black;
+}
+
+#a3 {
+    font-family: roboto;
+    margin-left: 5px;
+    height: 25px;
+    width: 60px;
+    border: none;
+    border-radius: 15px;
+    font-size: 14px;
+    box-shadow: 3px 3px 3px 1px black;
+}
+
+#a4 {
+    font-family: roboto;
+    margin-left: 5px;
+    height: 25px;
+    width: 60px;
+    border: none;
+    border-radius: 15px;
+    font-size: 14px;
+    box-shadow: 3px 3px 3px 1px black;
+}
+
+h2 {
+    font-family: roboto;
+    margin-top: 30px;
+    margin-left: 25px;
+    border-left: solid 4px #0a2342;
+    padding-left: 5px;
+    font-weight: 700;
+}
+
+#pro1 {
+    background-color: #0a2342;
+    width: 300px;
+    height: 300px;
+    margin: 30px auto 0px auto ;
+    border-radius: 25px;
+    box-shadow: 5px 5px 5px 2px black;
+    padding-top: 40px;
+    font-family: roboto;
+}
+
+#img1 {
+    background-color: #0f0f0f;
+    width: 70%;
+    height: 180px;
+    margin-bottom: 10px;
+}
+
+#title1 {
+    width: 50%;
+    margin-left: -60px;
+    color: white;
+}
+
+#p1 {
+    width: 50%;
+    text-align: right;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-right: -60px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+#b1 {
+    border: none;
+    height: 30px;
+    width: 120px;
+    background-color: royalblue;
+    border-radius: 20px;
+    box-shadow: 3px 3px 3px 2px black;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+}
+
+#pro2 {
+    background-color: #0a2342;
+    width: 300px;
+    height: 300px;
+    margin: 30px auto 0px auto ;
+    border-radius: 25px;
+    box-shadow: 5px 5px 5px 2px black;
+    padding-top: 40px;
+    font-family: roboto;
+}
+
+#img2 {
+    background-color: #0f0f0f;
+    width: 70%;
+    height: 180px;
+    margin-bottom: 10px;
+}
+
+#title2 {
+    width: 50%;
+    margin-left: -60px;
+    color: white;
+}
+
+#p2 {
+    width: 50%;
+    text-align: right;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-right: -60px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+#b2 {
+    border: none;
+    height: 30px;
+    width: 120px;
+    background-color: royalblue;
+    border-radius: 20px;
+    box-shadow: 3px 3px 3px 2px black;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+}
+
+#pro3 {
+    background-color: #0a2342;
+    width: 300px;
+    height: 300px;
+    margin: 30px auto 0px auto ;
+    border-radius: 25px;
+    box-shadow: 5px 5px 5px 2px black;
+    padding-top: 40px;
+    font-family: roboto;
+}
+
+#img3 {
+    background-color: #0f0f0f;
+    width: 70%;
+    height: 180px;
+    margin-bottom: 10px;
+}
+
+#title3 {
+    width: 50%;
+    margin-left: -60px;
+    color: white;
+}
+
+#p3 {
+    width: 50%;
+    text-align: right;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-right: -60px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+#b3 {
+    border: none;
+    height: 30px;
+    width: 120px;
+    background-color: royalblue;
+    border-radius: 20px;
+    box-shadow: 3px 3px 3px 2px black;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+}
+
+
+#list {
+    
+    color: black;
+    
+}
+
+#list1 , #list2 , #list3 , #list4 {
+    width: 100%;
+    height: 50px;
+    font-family: roboto;
+    font-size: 17px;
+    border: solid 1px black;
+    background-color: #0a2342;
+    color: white;
+    text-align: left;
+    padding-left: 20px;
+}
+
+#list1 {
+    margin-top: 20px;
+}
+
+
+#footer-end {
+    height: 90px;
+    background-color: #0a2342;
+}
+
+#title-end {
+    padding-top: 30px;
+    font-size: 17px;
+    color: white;
+}
